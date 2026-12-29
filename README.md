@@ -37,8 +37,8 @@ A duplicate detection tool that helps agents spot similar tickets raised for the
 | Category | ITSM |
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
+| Author | Ram Kumar |
+| ServiceNow release | Brazil |
 | Repository | `servicenow-project-08-duplicate-incident-detection` |
 
 ## Business problem
@@ -376,6 +376,4 @@ These tasks can also be created as GitHub Issues.
 
 Start only after all MVP tests pass. Add one improvement that addresses a limitation below.
 
-## Disclaimer
 
-This is an academic learning project built from course starter material in a ServiceNow PDI. It is not a production or client deployment. ServiceNow is a trademark of ServiceNow, Inc.
